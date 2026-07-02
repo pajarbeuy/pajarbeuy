@@ -11,7 +11,7 @@
 💬 &nbsp;Feel free to reach out to me for pro bono consulting and volunteering, or just for some interesting discussion.\
 ✉️ &nbsp;You can shoot me an email at pajar280505@gmail.com! I'll try to respond ) for more details about me. I'm open to feedback and suggestions!
 as soon as I can.\
-📄 &nbsp;Please have a look at my [Porto](https://pajarporto-new.vercel.app/
+📄 &nbsp;Please have a look at my [Porto](https://pajarporto-new.vercel.app)
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
 
 ### 🛠 &nbsp;Tech Stack
