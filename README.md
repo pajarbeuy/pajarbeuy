@@ -51,9 +51,9 @@ as soon as I can.\
 ### 🤝🏻 &nbsp;Connect with Me
 
 <p align="center">
-<a href="https://pajarporto-new.vercel.app"><img src="https://img.shields.io/badge/-adityavsingh.com-3423A6?style=flat&logo=Google-Chrome&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/pajar-37421b296/"><img src="https://img.shields.io/badge/-Aditya%20Vikram%20Singh-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
-<a href="mailto:pajar280505@gmail.com"><img src="https://img.shields.io/badge/-avsingh@umass.edu-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/pajaaar28_"><img src="https://img.shields.io/badge/-@adityavs__-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
-<a href="https://www.facebook.com/fajar.saputra.285453"><img src="https://img.shields.io/badge/-@AVS1508-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
+<a href="https://pajarporto-new.vercel.app"><img src="https://img.shields.io/badge/-Porto-3423A6?style=flat&logo=Google-Chrome&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/pajar-37421b296/"><img src="https://img.shields.io/badge/-Pajar-0077B5?style=flat&logo=Linkedin&logoColor=white"/></a>
+<a href="mailto:pajar280505@gmail.com"><img src="https://img.shields.io/badge/-pajar280505@gmail.com-D14836?style=flat&logo=Gmail&logoColor=white"/></a>
+<a href="https://www.instagram.com/pajaaar28_"><img src="https://img.shields.io/badge/-@pajaaar28_-E4405F?style=flat&logo=Instagram&logoColor=white"/></a>
+<a href="https://www.facebook.com/fajar.saputra.285453"><img src="https://img.shields.io/badge/-@fajar.saputra-1877F2?style=flat&logo=Facebook&logoColor=white"/></a>
 </p>
